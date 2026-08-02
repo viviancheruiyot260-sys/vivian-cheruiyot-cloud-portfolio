@@ -1,0 +1,28 @@
+Vivian Cheruiyot
+Junior Cloud Computing Engineer
+viviancheruiyot260@gmail.com
+Eldoret, Kenya
+
+PROFESSIONAL SUMMARY
+Passionate Junior Cloud Computing Engineer with a strong foundation in modern cloud infrastructure, primarily focused on Amazon Web Services (AWS). Currently participating in an intensive 3-month cloud computing mentorship program focusing on cloud computing fundamentals, Linux administration, and core AWS services.
+
+SKILLS
+- Cloud & AWS Core: AWS, EC2, S3, IAM, CloudFormation
+- Systems & DevOps: Linux Administration, Git, GitHub, Bash Scripting
+- Frontend Basics: HTML5, CSS3, JavaScript
+
+EXPERIENCE / EDUCATION
+- 3-Month Cloud Computing Mentorship (Present)
+  Currently enrolled in an intensive mentorship program. Gaining practical experience in the fundamentals of cloud computing, Linux administration, and deploying scalable AWS architectures.
+
+PROJECTS
+- AWS EC2 Instance Deployment
+  Provisioned and configured a scalable EC2 instance architecture. Implemented security groups, SSH access, and deployed a sample application demonstrating high availability.
+- AWS S3 Static Website Hosting
+  Deployed a static portfolio website using Amazon S3. Configured bucket policies for public read access and utilized Route 53 for custom domain routing.
+- Linux Administration Lab
+  Set up a comprehensive Linux environment simulating a corporate server. Managed user permissions, set up cron jobs for backups, and configured basic firewall rules using iptables.
+
+CERTIFICATIONS
+- Cloud Essentials Knowledge Badge Assessment (AWS Training and Certification)
+  https://www.credly.com/badges/a49a5a0d-a7a9-4bca-b273-9c4f1c1fd024
